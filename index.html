@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Gaming OS</title>
+  <link rel="stylesheet" href="css/os.css" />
+</head>
+<body>
+  <div id="desktop">
+    <div id="icons"></div>
+    <div id="windows"></div>
+  </div>
+
+  <div id="taskbar">
+    <button id="start-btn" title="Start">🎮</button>
+    <div id="task-list"></div>
+    <div id="clock"></div>
+  </div>
+
+  <div id="start-menu" hidden>
+    <button data-app="launcher">Game Launcher</button>
+    <button data-app="settings">Display Settings</button>
+    <button data-app="about">About</button>
+  </div>
+
+  <script type="module" src="js/kernel.js"></script>
+</body>
+</html>
